@@ -1,6 +1,6 @@
-# Headroom legal site agent rules
+# Payleft legal site agent rules (formerly Headroom)
 
-This is the Headroom marketing/legal GitHub Pages site.
+This is the Payleft (formerly Headroom) legal GitHub Pages site. The App Store privacy URL points here, so keep these paths.
 
 ## Proof-first PR rule
 
